@@ -77,7 +77,7 @@ st.markdown(
 )
 
 st.markdown(
-    "<div class='subtitle'>Powered by Groq • Llama 3.3 70B</div>",
+    "<div class='subtitle'>Powered by Groq • openai/gpt-oss-120b</div>",
     unsafe_allow_html=True,
 )
 
@@ -103,7 +103,7 @@ with st.sidebar:
     st.divider()
 
     st.write("### Model")
-    st.info("llama-3.3-70b-versatile")
+    st.info("openai/gpt-oss-120b")
 
     st.divider()
 
@@ -151,7 +151,7 @@ if prompt:
         with st.spinner("Thinking..."):
 
             stream = client.chat.completions.create(
-                model="llama-3.3-70b-versatile",
+                model="openai/gpt-oss-120b",
                 messages=st.session_state.messages,
                 stream=True,
             )
